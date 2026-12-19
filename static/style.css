@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--ink:#30231d;--muted:#8c7a6e;--cream:#f8f3ec;--paper:#fffdf9;--brown:#75452f;--line:#eee4d9;--gold:#d59b45}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+.topbar{height:72px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e9dfd4;background:#fbf8f3}
+.brand{font-weight:700;font-size:19px;color:var(--ink);text-decoration:none}.tag,.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;color:var(--brown)}
+.container{max-width:780px;margin:0 auto;padding:64px 24px 28px}.intro{text-align:center;margin-bottom:42px}.intro .eyebrow{margin:0 0 16px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(42px,7vw,66px);line-height:1.08;margin:0;letter-spacing:-1.5px}h1 em{color:var(--brown)}
+.subtitle{max-width:430px;margin:18px auto 0;color:var(--muted);line-height:1.7;font-size:14px}
+.board{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 30px;box-shadow:0 16px 45px #5a3a2010}
+.board-heading{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}.board-heading .eyebrow{margin:0 0 6px;font-size:9px}h2{font-family:'Playfair Display',serif;font-size:25px;margin:0}
+.live{font-size:9px;letter-spacing:1.2px;color:#6c8b60;font-weight:700}.live i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#79a56a;margin-right:6px;box-shadow:0 0 0 4px #79a56a20}
+.coffee-list{padding-top:8px}.coffee-row{display:flex;align-items:center;gap:14px;padding:17px 0;border-bottom:1px solid #f1ebe4}.coffee-row:last-child{border-bottom:0}
+.rank{width:28px;color:#b3a397;font-size:12px;font-weight:700}.coffee-icon{width:43px;height:43px;border-radius:13px;background:#f4e9dc;display:grid;place-items:center;font-size:22px;flex-shrink:0}
+.coffee-info{flex:1;min-width:0}.coffee-name{font-size:14px;font-weight:700}.coffee-votes{font-size:11px;color:var(--muted);margin-top:4px}
+.vote-btn{border:1px solid #dfcabb;background:#fffaf5;color:var(--brown);border-radius:9px;padding:9px 15px;font:600 12px 'DM Sans';cursor:pointer;transition:.2s}.vote-btn:hover{background:var(--brown);color:white;transform:translateY(-1px)}.vote-btn:disabled{opacity:.55;cursor:wait}
+.leader{background:#fff9ef;margin:0 -12px;padding:17px 12px;border-radius:12px;border-bottom:0}.leader .rank{color:var(--gold)}.leader .coffee-icon{background:#f6e3bf}.leader .coffee-name:after{content:'  ★ TOP BREW';font-size:8px;letter-spacing:.6px;color:#b47b28;vertical-align:middle}
+.message{min-height:18px;margin:8px 0 0;text-align:center;color:var(--brown);font-size:11px}.loading{text-align:center;color:var(--muted);padding:24px}
+footer{text-align:center;color:#a39184;font-size:11px;padding:28px 0 0}footer span{color:var(--brown)}
+@media(max-width:520px){.topbar{padding:0 20px}.tag{font-size:8px}.container{padding:44px 15px 20px}.board{padding:22px 17px}.coffee-row{gap:9px}.coffee-icon{width:38px;height:38px}.vote-btn{padding:8px 11px}}

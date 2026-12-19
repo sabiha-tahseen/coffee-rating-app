@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew Battle | Coffee Ratings</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">☕ Brew Battle</a>
+    <span class="tag">THE COMMUNITY COFFEE CHART</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">YOUR TASTE. YOUR VOTE.</p>
+      <h1>Which coffee<br><em>rules them all?</em></h1>
+      <p class="subtitle">Every vote counts. Pick your favourite brew and help it climb to the top.</p>
+    </section>
+
+    <section class="board">
+      <div class="board-heading">
+        <div>
+          <p class="eyebrow">LIVE LEADERBOARD</p>
+          <h2>Popular brews</h2>
+        </div>
+        <span class="live"><i></i> LIVE VOTES</span>
+      </div>
+      <div id="coffee-list" class="coffee-list">
+        <p class="loading">Loading the coffee menu...</p>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+    <footer>Made for coffee people, one click at a time. <span>☕</span></footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
